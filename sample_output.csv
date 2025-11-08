@@ -1,0 +1,7 @@
+flight,seats,load_factor,dep_time,category,origin,destination,pax,t1_pct_applied,t2_pct_applied,t3_pct_applied,t1_pax,t2_pax,t3_pax,eligible
+BA001,300,0.85,08:30,LH-NA,LHR,JFK,255,3.0,5.0,25.0,8,13,64,85
+BA045,300,0.85,10:00,LH-NA,LHR,LAX,255,3.0,5.0,25.0,8,13,64,85
+BA200,320,0.85,13:00,LH-APAC,LHR,HKG,272,4.0,6.0,30.0,11,16,82,109
+BA330,160,0.85,07:00,SH-EU,LHR,MAD,136,0.5,1.0,7.0,1,1,10,12
+BA720,160,0.85,12:30,SH-LEIS,LHR,BCN,136,0.2,0.3,3.0,0,0,4,4
+BA900,300,0.85,18:30,LH-MEAF,LHR,DXB,255,2.625,4.2,22.44,7,11,57,75

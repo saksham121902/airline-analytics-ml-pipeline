@@ -1,0 +1,7 @@
+category,t1_pct,t2_pct,t3_pct,description
+SH-EU,0.5,1.0,7.0,Short-haul Europe (business + commuter mix)
+SH-LEIS,0.2,0.3,3.0,Short-haul leisure-heavy routes
+LH-NA,3.0,5.0,25.0,Long-haul North America
+LH-APAC,4.0,6.0,30.0,Long-haul Asia / Australasia
+LH-MEAF,2.5,4.0,22.0,Long-haul Middle East & Africa
+LH-PREMIUM,5.0,8.0,40.0,High premium share long-haul (corporate peaks)
